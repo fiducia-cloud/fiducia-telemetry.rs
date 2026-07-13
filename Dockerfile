@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # CI/test image for the shared telemetry library.
-FROM rust:1.95.0-slim-bookworm
+FROM rust:1.97.0-slim-bookworm
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git ca-certificates
 RUN useradd --create-home --uid 10001 ci \
